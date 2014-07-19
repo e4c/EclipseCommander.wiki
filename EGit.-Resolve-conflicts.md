@@ -1,3 +1,5 @@
+[EGit User Guide](http://wiki.eclipse.org/EGit/User_Guide)
+
 To solve conficts, You should
 
 1. Open Git perspective
