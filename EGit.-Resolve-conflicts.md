@@ -1,0 +1,9 @@
+To solve conficts, You should
+
+1. Open Git perspective
+
+2. Switch to `Git Staging` view
+
+3. Select unstaged changes and choose `Add to git index` in context menu
+
+4.
