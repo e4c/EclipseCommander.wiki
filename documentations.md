@@ -1,2 +1,3 @@
+ * [How to write an Eclipse installer](http://help.eclipse.org/luna/index.jsp)
 
- * [How to write an Eclipse installer](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fextension-points%2Findex.html)
+* [Eclipse RCP Mac OS App Export Tricks](http://satreth.blogspot.ru/2012/02/eclipse-rcp-make-it-mac-os-app.html)
