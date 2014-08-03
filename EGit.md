@@ -9,3 +9,5 @@
 А после перезагрузки настроить репозиторий для тасков
 ![github issues repository](https://cloud.githubusercontent.com/assets/1450943/3790296/bd2947ac-1af7-11e4-911f-a9b0dc08990f.png)
 
+![github_issue_repo_settings](https://cloud.githubusercontent.com/assets/1450943/3790312/43a3af1a-1af9-11e4-847c-1510c5758e5a.png)
+
