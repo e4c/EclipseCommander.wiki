@@ -4,6 +4,6 @@ see [Creating folders inside github.com repo without using Git](http://stackover
 
 
 ***
-### How to upload images to github wiki?
+### How to upload images to wiki?
 
-see 
+see []()
