@@ -20,6 +20,7 @@
     * [p2 site](http://download.eclipse.org/nattable/releases/1.1.0/repository/)
 
   2.2. [Eclipse Orbit](http://download.eclipse.org/tools/orbit/downloads/)
+    * [p2 site](http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/)
 
 from here I need [glazed lists](http://www.glazedlists.com/), [apache commons lang](http://commons.apache.org/proper/commons-lang/) and [commons logging](http://commons.apache.org/proper/commons-logging/)
 
