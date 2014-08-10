@@ -9,8 +9,10 @@
 2. NatTable
 
 
-3. E4 tools
- * link - [e4 tools p2 site](http://download.eclipse.org/e4/downloads/drops/S-0.15-201401152200/repository)
- установил:
+3. [Eclipse E4 Tools](http://download.eclipse.org/e4/downloads/) from vogella p2 sites:
+ - [vogella kepler e4 tools](http://download.vogella.com/kepler/e4tools)
+ - [vogella luna e4 tools](http://download.vogella.com/luna/e4tools)
+Do not install from original sites (see (e4.FAQ)[e4.-FAQ] why:
+ - [R.014](http://download.eclipse.org/e4/downloads/drops/R-0.14-201306242200/repository) or 
+ - [R.015](http://download.eclipse.org/e4/downloads/drops/S-0.15-201401152200/repository)
  3.1. E4 CSS Spy
- 3.2. Eclipse e4 Tools
