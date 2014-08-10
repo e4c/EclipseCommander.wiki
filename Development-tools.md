@@ -15,17 +15,24 @@
        [EclipseSource - Tips and Tricks: Using Eclipse with GitHub](http://eclipsesource.com/blogs/2012/08/28/tips-and-tricks-using-eclipse-with-github/)
 
 2. NatTable
+
   2.1. [Nebula NatTable 1.1.0](https://www.eclipse.org/nattable/download.php)
     * [p2 site](http://download.eclipse.org/nattable/releases/1.1.0/repository/)
+
   2.2. [Eclipse Orbit](http://download.eclipse.org/tools/orbit/downloads/)
+
 from here I need [glazed lists](http://www.glazedlists.com/), [apache commons lang](http://commons.apache.org/proper/commons-lang/) and [commons logging](http://commons.apache.org/proper/commons-logging/)
+
     * [p2 site](http://download.eclipse.org/tools/orbit/downloads/drops/R20140525021250/repository/)
 
 3. [Eclipse E4 Tools](http://download.eclipse.org/e4/downloads/) from vogella p2 sites:
+
  - [vogella kepler e4 tools](http://download.vogella.com/kepler/e4tools)
  - [vogella luna e4 tools](http://download.vogella.com/luna/e4tools)
 
 Do not install from original sites (see [e4.FAQ](e4.-FAQ) why):
+
  - [R.014](http://download.eclipse.org/e4/downloads/drops/R-0.14-201306242200/repository) or 
  - [R.015](http://download.eclipse.org/e4/downloads/drops/S-0.15-201401152200/repository)
+
  3.1. E4 CSS Spy
