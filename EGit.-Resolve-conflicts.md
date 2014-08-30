@@ -1,4 +1,4 @@
-[EGit User Guide](http://wiki.eclipse.org/EGit/User_Guide)
+[EGit User Guide](http://wiki.eclipse.org/EGit/User_Guide). [Resolving a merge conflict](http://wiki.eclipse.org/EGit/User_Guide#Resolving_a_merge_conflict)
 
 To solve conficts, You should
 
