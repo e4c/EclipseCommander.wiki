@@ -30,3 +30,5 @@
 7. UnrealCommander
 
 8. NexusFile
+
+9. [eclipse commander](http://www.viplugin.com/eclipsecommander.htm) on [market place](http://marketplace.eclipse.org/taxonomy/term/2845) by Mikhail Bartel
