@@ -6,7 +6,8 @@ see [Creating folders inside github.com repo without using Git](http://stackover
 ***
 ### How to upload images to wiki?
 
-see []()
+ 1. attach image into [wiki images ticket](https://github.com/e4c/EclipseCommander/issues/18)
+ 2. copy link and use it on wiki page
 
 ***
 ## how to update a fork directly from GitHub ?
