@@ -14,6 +14,9 @@
     * docs:
        [EclipseSource - Tips and Tricks: Using Eclipse with GitHub](http://eclipsesource.com/blogs/2012/08/28/tips-and-tricks-using-eclipse-with-github/)
 
+  1.3 Install the e4 spies from the vogella GmbH
+http://dl.bintray.com/vogellacompany/e4tools
+
   1.3. Code Style
   * обязательно сразу настраиваем форматирование. 
   * TODO
