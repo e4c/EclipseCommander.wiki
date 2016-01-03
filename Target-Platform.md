@@ -1,66 +1,16 @@
-**org.eclipse.rcp**
- 1. org.eclipse.help
- 2. org.eclipse.rcp
- 3. org.eclipse.ui
- 4. org.eclipse.ui.workbench
- 5. org.eclipse.update.configuration
+Опишем что должно входить в целевую платформу:
 
-**org.eclipse.e4.rcp**
- * com.ibm.icu
- * javax.annotation
- * javax.inject
- * javax.xml
- * org.apache.batik.css
- * org.apache.batik.util
- * org.apache.batik.util.gui
- * org.apache.felix.gogo.command
- * org.apache.felix.gogo.runtime
- * org.apache.felix.gogo.shell
- * org.eclipse.core.commands
- * org.eclipse.core.contenttype
- * org.eclipse.core.databinding
- * org.eclipse.core.databinding.beans
- * org.eclipse.core.databinding.observable
- * org.eclipse.core.databinding.property
- * org.eclipse.core.expressions
- * org.eclipse.core.jobs
- * org.eclipse.core.runtime
- * org.eclipse.e4.core.commands
- * org.eclipse.e4.core.contexts
- * org.eclipse.e4.core.di
- * org.eclipse.e4.core.di.extensions
- * org.eclipse.e4.core.services
- * org.eclipse.e4.ui.bindings
- * org.eclipse.e4.ui.css.core
- * org.eclipse.e4.ui.css.swt
- * org.eclipse.e4.ui.css.swt.theme
- * org.eclipse.e4.ui.di
- * org.eclipse.e4.ui.model.workbench
- * org.eclipse.e4.ui.services
- * org.eclipse.e4.ui.widgets
- * org.eclipse.e4.ui.workbench
- * org.eclipse.e4.ui.workbench.addons.swt
- * org.eclipse.e4.ui.workbench.renderers.swt
- * org.eclipse.e4.ui.workbench.swt
- * org.eclipse.e4.ui.workbench3
- * org.eclipse.equinox.app
- * org.eclipse.equinox.bidi
- * org.eclipse.equinox.common
- * org.eclipse.equinox.console
- * org.eclipse.equinox.ds
- * org.eclipse.equinox.event
- * org.eclipse.equinox.launcher
- * org.eclipse.equinox.launcher.win32.win32.x86_64
- * org.eclipse.equinox.preferences
- * org.eclipse.equinox.registry
- * org.eclipse.equinox.simpleconfigurator
- * org.eclipse.equinox.util
- * org.eclipse.jface
- * org.eclipse.jface.databinding
- * org.eclipse.osgi
- * org.eclipse.osgi.services
- * org.eclipse.swt
- * org.eclipse.swt.win32.win32.x86_64
- * org.w3c.css.sac
- * org.w3c.dom.smil
- * org.w3c.dom.svg
+Основные компоненты:
+ 1. Eclipse RCP SDK 4.4.2 (для Luna)
+ 2. EMF Core 2.10.2
+ 3. EMF Common 2.10.1
+
+Дополнительные компоненты:
+ 1. Nattable Core 1.1.0
+ 2. Glazed List 1.9.0
+ 3. Apache Common Lang 2.6.0
+ 4. Apache Common Logging 1.1.1
+ 5. SLF4J API 1.7.2
+ 6. Logback Core 1.0.7
+ 7. Logback Classic 1.0.7
+ 8. Logback Native SLF4J Logger 1.0.7
