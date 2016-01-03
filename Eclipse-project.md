@@ -1,7 +1,7 @@
 Eclipse Project 4.5.0
 
 Eclipse Project
- - e4 Project
+ - [e4 Project](https://projects.eclipse.org/projects/eclipse.e4)
  - Eclipse Platform
    - Platform Debug
    - Platform Text
